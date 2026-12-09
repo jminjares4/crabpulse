@@ -1,0 +1,42 @@
+# Zensical config for the crabpulse docs site.
+# Docs: https://zensical.org/docs/
+
+[project]
+site_name = "crabpulse"
+site_description = "A health check for sensor logs, built in Rust."
+site_url = "https://jminjares4.github.io/crabpulse/"
+repo_url = "https://github.com/jminjares4/crabpulse"
+
+# The pages in the sidebar, in order. Add a line here when you add a page.
+nav = [
+  { "Home" = "index.md" },
+  { "Getting started" = "getting-started.md" },
+]
+
+# Our own colors and small style tweaks live in this file.
+extra_css = ["stylesheets/crabpulse.css"]
+
+[project.theme]
+logo = "assets/img/crabpulse-icon.svg"
+favicon = "assets/img/favicon.svg"
+
+# Fonts are loaded from Google Fonts.
+[project.theme.font]
+text = "Inter"
+code = "JetBrains Mono"
+
+# Light mode. "custom" means the colors come from crabpulse.css.
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+# Dark mode.
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"

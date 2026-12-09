@@ -1,0 +1,52 @@
+/* crabpulse theme: matches the logo.
+   Graphite + Off White for the base, Rust Orange only for highlights. */
+
+/* Light mode: off-white pages, graphite text */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f6f4f0;          /* Off White */
+  --md-default-fg-color: #20242b;          /* Graphite */
+  --md-default-fg-color--light: #535a63;   /* Steel Gray */
+  --md-primary-fg-color: #e65d2f;          /* Rust Orange */
+  --md-primary-fg-color--light: #ef7a52;
+  --md-primary-fg-color--dark: #b8461f;
+  --md-accent-fg-color: #e65d2f;           /* hover and active states */
+  --md-accent-fg-color--transparent: rgba(230, 93, 47, 0.1);
+  --md-typeset-a-color: #b8461f;           /* darker orange so links stay readable */
+  --md-code-bg-color: #ebe8e2;
+}
+
+/* Dark mode: graphite pages, off-white text */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #20242b;          /* Graphite */
+  --md-default-fg-color: #f6f4f0;          /* Off White */
+  --md-default-fg-color--light: #9aa1aa;
+  --md-primary-fg-color: #e65d2f;
+  --md-primary-fg-color--light: #ef7a52;
+  --md-primary-fg-color--dark: #b8461f;
+  --md-accent-fg-color: #f08a5d;
+  --md-accent-fg-color--transparent: rgba(240, 138, 93, 0.12);
+  --md-typeset-a-color: #f08a5d;           /* lighter orange on dark */
+  --md-code-bg-color: #2b3039;
+}
+
+/* A thin orange line under the header */
+.md-header {
+  border-bottom: 2px solid var(--md-primary-fg-color);
+}
+
+/* Headings: a little tighter and bolder */
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.md-typeset h2 {
+  font-weight: 600;
+}
+
+/* Links: no underline until you hover */
+.md-typeset a {
+  text-decoration: none;
+}
+.md-typeset a:hover {
+  text-decoration: underline;
+}
