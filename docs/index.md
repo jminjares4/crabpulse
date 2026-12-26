@@ -1,7 +1,7 @@
 <img src="assets/img/crabpulse-wordmark-light.svg#only-light" alt="CrabPulse" width="320">
 <img src="assets/img/crabpulse-wordmark-dark.svg#only-dark" alt="CrabPulse" width="320">
 
-# Take the pulse of your sensor data
+# Break it. Detect it. Recover.
 
 CrabPulse is a terminal simulator for fault detection, isolation and recovery (FDIR) on a flight
 vehicle.
