@@ -1,7 +1,7 @@
 ![CrabPulse](docs/assets/img/crabpulse-logo-light.svg#gh-light-mode-only)
 ![CrabPulse](docs/assets/img/crabpulse-logo-dark.svg#gh-dark-mode-only)
 
-**Take the pulse of your sensor data.**
+**Break it. Detect it. Recover.**
 
 [![CI](https://github.com/jminjares4/crabpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/jminjares4/crabpulse/actions/workflows/ci.yml)
 [![Docs](https://github.com/jminjares4/crabpulse/actions/workflows/docs.yml/badge.svg)](https://jminjares4.github.io/crabpulse/)
@@ -17,6 +17,7 @@ vehicle. It's also how I'm learning Rust, so it grows one version at a time.
 Early. `cargo run` doesn't do anything useful yet.
 
 ## Roadmap
+
 See the [full roadmap](docs/roadmap.md) for progress.
 
 | Version | What's coming | Status |
