@@ -3,8 +3,7 @@
 
 # Take the pulse of your sensor data
 
-crabpulse is a command-line tool that reads a sensor log and tells you whether the data
-looks healthy: frozen channels, spikes, missing samples, slow drift.
+CrabPulse is a terminal simulator for fault detection, isolation and recovery (FDIR) on a flight
+vehicle.
 
-It's an early work in progress, and it's also how I'm learning Rust. This site grows as
-the tool does.
+It's an early work in progress, and it's also how I'm learning Rust.

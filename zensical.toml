@@ -3,7 +3,7 @@
 
 [project]
 site_name = "crabpulse"
-site_description = "A health check for sensor logs, built in Rust."
+site_description = "A fault detection, isolation and recovery (FDIR) simulator, built in Rust."
 site_url = "https://jminjares4.github.io/crabpulse/"
 repo_url = "https://github.com/jminjares4/crabpulse"
 
@@ -11,6 +11,8 @@ repo_url = "https://github.com/jminjares4/crabpulse"
 nav = [
   { "Home" = "index.md" },
   { "Getting started" = "getting-started.md" },
+  { "Design" = "design.md" },
+  { "Roadmap" = "roadmap.md" },
 ]
 
 # Our own colors and small style tweaks live in this file.

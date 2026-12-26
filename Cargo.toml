@@ -2,5 +2,8 @@
 name = "crabpulse"
 version = "0.1.0"
 edition = "2024"
+description = "A fault detection, isolation and recovery (FDIR) simulator for a flight vehicle."
+license = "MIT"
+repository = "https://github.com/jminjares4/crabpulse"
 
 [dependencies]
