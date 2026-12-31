@@ -16,11 +16,11 @@ in Stages 1–3. After Stage 4, add tests with each change in behavior.
 
 ### 1. Range check
 
-- [ ] Review functions, parameters and return values
-- [ ] Write `is_out_of_range` in `main.rs`, call it and print the result
-- [ ] Check readings below, within and above the gyro limits of -20 to 20 deg/s
-- [ ] Verify that both endpoints are valid
-- [ ] Treat NaN and both infinities as out of range
+- [x] Review functions, parameters and return values
+- [x] Write `is_out_of_range` in `main.rs`, call it and print the result
+- [x] Check readings below, within and above the gyro limits of -20 to 20 deg/s
+- [x] Verify that both endpoints are valid
+- [x] Treat NaN and both infinities as out of range
 
 ### 2. One sensor
 
