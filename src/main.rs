@@ -1,4 +1,11 @@
 // crabpulse
+use std::thread;
+use std::time::Duration;
+
+fn sleep(millis: u64) {
+    thread::sleep(Duration::from_millis(millis));
+}
+
 const GYRO_MAX_RANGE: f64 = 20.0;
 const GYRO_MIN_RANGE: f64 = -20.0;
 
@@ -29,24 +36,19 @@ impl Gyro {
     pub fn is_out_of_range(&self) -> bool {
         !self.reading.is_finite() || (self.reading > self.max || self.reading < self.min)
     }
+
+    pub fn display(&self) {
+        println!(
+            "{}| {:.2} {} | is_out_of_range ({})",
+            self.name,
+            self.reading,
+            self.unit,
+            self.is_out_of_range()
+        );
+    }
 }
 
 fn main() {
-    let degrees: [f64; 12] = [
-        38.0,
-        4.2,
-        23.5,
-        1.53,
-        -85.12,
-        10.14,
-        -7.65,
-        35.34,
-        -4.76,
-        15.6,
-        f64::NAN,
-        f64::INFINITY,
-    ];
-
     let mut gyro = Gyro::new(
         "Gyro".to_string(),
         "deg/sec".to_string(),
@@ -55,16 +57,32 @@ fn main() {
         0.0,
     );
 
-    println!("{:?}", gyro);
+    let offsets = [0.1, -0.15, 0.05, -0.08, 0.12];
+    let mut base = 0.0;
 
-    for degree in degrees {
-        gyro.update_reading(degree);
-        println!(
-            "{}: {:6.2} {}, is_out_of_range: {}",
-            gyro.name,
-            gyro.reading,
-            gyro.unit,
-            gyro.is_out_of_range()
-        );
+    // 1. Twenty readings with small fixed offsets
+    for idx in 0..20 {
+        let offset = offsets[idx % offsets.len()];
+        base += offset;
+        gyro.update_reading(base);
+        // print + sleep
+        gyro.display();
+        sleep(100);
+    }
+
+    // 2. Three out-of-range readings in a row
+    for _ in 0..3 {
+        gyro.update_reading(25.0);
+        // print + sleep
+        gyro.display();
+        sleep(100);
+    }
+
+    // 3. Ten identical valid readings (frozen)
+    for _ in 0..10 {
+        gyro.update_reading(5.0);
+        // print + sleep
+        gyro.display();
+        sleep(100);
     }
 }
