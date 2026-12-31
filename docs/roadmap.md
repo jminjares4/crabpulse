@@ -24,11 +24,11 @@ in Stages 1–3. After Stage 4, add tests with each change in behavior.
 
 ### 2. One sensor
 
-- [ ] Define a `Sensor` struct in `main.rs` with a name, unit, limits and reading
-- [ ] Create a gyro and print its reading with units
-- [ ] Add a constructor
-- [ ] Add a method to update the reading
-- [ ] Reuse the range check to report whether the reading is valid
+- [x] Define a `Sensor` struct in `main.rs` with a name, unit, limits and reading
+- [x] Create a gyro and print its reading with units
+- [x] Add a constructor
+- [x] Add a method to update the reading
+- [x] Reuse the range check to report whether the reading is valid
 
 ### 3. Simulated readings
 
