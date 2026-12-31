@@ -32,11 +32,11 @@ in Stages 1–3. After Stage 4, add tests with each change in behavior.
 
 ### 3. Simulated readings
 
-- [ ] Update and print the gyro reading 20 times in a loop
-- [ ] Add a short delay between readings
-- [ ] Use a fixed sequence of small offsets to simulate repeatable noise
-- [ ] Try three out-of-range readings in a row
-- [ ] Repeat one valid reading ten times to simulate a frozen gyro
+- [x] Update and print the gyro reading 20 times in a loop
+- [x] Add a short delay between readings
+- [x] Use a fixed sequence of small offsets to simulate repeatable noise
+- [x] Try three out-of-range readings in a row
+- [x] Repeat one valid reading ten times to simulate a frozen gyro
 
 ### 4. First unit tests
 
