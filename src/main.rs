@@ -86,3 +86,89 @@ fn main() {
         sleep(100);
     }
 }
+
+#[cfg(test)]
+mod test {
+    use super::*;
+
+    fn create_sensor() -> Sensor {
+        Sensor::new(
+            "Sensor".to_string(),
+            "unitless".to_string(),
+            GYRO_MAX_RANGE,
+            GYRO_MIN_RANGE,
+            0.0,
+        )
+    }
+
+    #[test]
+    fn test_in_range() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(10.0);
+        assert!(!sensor.is_out_of_range());
+    }
+    #[test]
+    fn test_out_range_min() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(-25.0);
+        assert!(sensor.is_out_of_range());
+    }
+
+    #[test]
+    fn test_out_range_max() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(25.0);
+        assert!(sensor.is_out_of_range());
+    }
+
+    #[test]
+    fn test_max_range() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(20.0);
+        assert!(!sensor.is_out_of_range());
+    }
+    #[test]
+    fn test_min_range() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(-20.0);
+        assert!(!sensor.is_out_of_range());
+    }
+
+    #[test]
+    fn test_pos_inf_range() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(f64::INFINITY);
+        assert!(sensor.is_out_of_range());
+    }
+
+    #[test]
+    fn test_neg_inf_range() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(f64::NEG_INFINITY);
+        assert!(sensor.is_out_of_range());
+    }
+
+    #[test]
+    fn test_nan_range() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(f64::NAN);
+        assert!(sensor.is_out_of_range());
+    }
+
+    #[test]
+    fn test_sensor_create() {
+        let sensor = create_sensor();
+        assert_eq!(sensor.name, "Sensor");
+        assert_eq!(sensor.unit, "unitless");
+        assert_eq!(sensor.max, GYRO_MAX_RANGE);
+        assert_eq!(sensor.min, GYRO_MIN_RANGE);
+        assert_eq!(sensor.reading, 0.0);
+    }
+
+    #[test]
+    fn test_sensor_update_reading() {
+        let mut sensor = create_sensor();
+        sensor.update_reading(42.0);
+        assert_eq!(sensor.reading, 42.0);
+    }
+}
