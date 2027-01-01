@@ -8,13 +8,24 @@ fn sleep(millis: u64) {
 }
 
 fn main() {
-    let mut gyro = sensors::Sensor::new(
+    let result = sensors::Sensor::new(
         "Sensor".to_string(),
         "deg/sec".to_string(),
         GYRO_MAX_RANGE,
         GYRO_MIN_RANGE,
         0.0,
     );
+
+    let mut gyro = match result {
+        Ok(sensor) => {
+            println!("valid sensor: {:?}", sensor);
+            sensor
+        }
+        Err(err) => {
+            println!("Error: {:?}", err);
+            return;
+        }
+    };
 
     let offsets = [0.1, -0.15, 0.05, -0.08, 0.12];
     let mut base = 0.0;

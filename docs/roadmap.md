@@ -57,11 +57,11 @@ in Stages 1–3. After Stage 4, add tests with each change in behavior.
 
 ### 6. Sensor validation
 
-- [ ] Learn how `Result` represents success and failure
-- [ ] Reject non-finite limits in the constructor
-- [ ] Require the minimum to be less than the maximum
-- [ ] Handle sensor creation errors in `main.rs`
-- [ ] Test valid, equal, reversed and non-finite limits
+- [x] Learn how `Result` represents success and failure
+- [x] Reject non-finite limits in the constructor
+- [x] Require the minimum to be less than the maximum
+- [x] Handle sensor creation errors in `main.rs`
+- [x] Test valid, equal, reversed and non-finite limits
 
 ### 7. Out-of-range detection
 
