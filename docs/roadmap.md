@@ -40,12 +40,12 @@ in Stages 1–3. After Stage 4, add tests with each change in behavior.
 
 ### 4. First unit tests
 
-- [ ] Learn how Rust runs a test and how assertions report failures
-- [ ] Write one test for a valid reading in `main.rs` and run it with `cargo test`
-- [ ] Change the expected result, read the failure and restore the correct expectation
-- [ ] Test both endpoints and a value beyond each one
-- [ ] Test NaN and both infinities
-- [ ] Test sensor creation and reading updates
+- [x] Learn how Rust runs a test and how assertions report failures
+- [x] Write one test for a valid reading in `main.rs` and run it with `cargo test`
+- [x] Change the expected result, read the failure and restore the correct expectation
+- [x] Test both endpoints and a value beyond each one
+- [x] Test NaN and both infinities
+- [x] Test sensor creation and reading updates
 
 ### 5. Modules
 
