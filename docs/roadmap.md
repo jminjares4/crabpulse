@@ -49,11 +49,11 @@ in Stages 1–3. After Stage 4, add tests with each change in behavior.
 
 ### 5. Modules
 
-- [ ] Learn how packages, crates, `mod`, `pub` and `use` fit together
-- [ ] Move the range check and its tests into `src/checks.rs` and call it from `main.rs`
-- [ ] Move the sensor and its tests into `src/sensor.rs` and update the imports
-- [ ] Expose both modules through `src/lib.rs` and use the library from `main.rs`
-- [ ] Verify that the output and test results are unchanged
+- [x] Learn how packages, crates, `mod`, `pub` and `use` fit together
+- [x] Move the range check and its tests into `src/checks.rs` and call it from `main.rs`
+- [x] Move the sensor and its tests into `src/sensor.rs` and update the imports
+- [x] Expose both modules through `src/lib.rs` and use the library from `main.rs`
+- [x] Verify that the output and test results are unchanged
 
 ### 6. Sensor validation
 
