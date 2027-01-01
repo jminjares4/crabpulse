@@ -10,7 +10,7 @@ const GYRO_MAX_RANGE: f64 = 20.0;
 const GYRO_MIN_RANGE: f64 = -20.0;
 
 #[derive(Debug)]
-struct Gyro {
+struct Sensor {
     name: String,
     unit: String,
     max: f64,
@@ -18,7 +18,7 @@ struct Gyro {
     reading: f64,
 }
 
-impl Gyro {
+impl Sensor {
     pub fn new(name: String, unit: String, max: f64, min: f64, reading: f64) -> Self {
         Self {
             name,
@@ -49,8 +49,8 @@ impl Gyro {
 }
 
 fn main() {
-    let mut gyro = Gyro::new(
-        "Gyro".to_string(),
+    let mut gyro = Sensor::new(
+        "Sensor".to_string(),
         "deg/sec".to_string(),
         GYRO_MAX_RANGE,
         GYRO_MIN_RANGE,
